@@ -16,3 +16,13 @@ TP en Numerique 3 permettant de découvrir l'heritage et le polymorphisme en Jav
 
 ## Technologies utilisées 
 - Java, NetBeans, Git et GitHUB
+
+## Comment ouvrir et exécuter le projet
+### Application
+- NetBeans IDE
+
+### NetBeans
+1. Ouvrir NetBeans et créer un nouveau projet Java (**File → New Project → Java with Ant → Java Application**).
+2. Créer un package nommé "tppressing".
+3. Placer les fichiers sources ".java" dans ce package (en conservant les noms de classes correspondant aux fichiers, par exemple « TPPressing.java", « Client.java", « Depot.java", etc.).
+4. Lancer l'exécution sur la classe principale « TPPressing" 
